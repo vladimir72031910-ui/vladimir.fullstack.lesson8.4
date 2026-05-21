@@ -18,7 +18,7 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    width: 320px;
+    width: 100%;
     height: 56px;
     background: linear-gradient(to right, #F8F8F8 30%, #FFFFFF 70%);
 }
@@ -33,21 +33,74 @@ body {
     color: #7E7E82;
 }
 
-.brand-name {
+
+.swiper-slide{
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
     background-color: #FFFFFF;
-    width: 240px;
-    height: 72px;
     min-width: 240px;
     min-height: 72px;
+    max-width: 240px;
+    max-height: 72px;
     padding-left: 15px;
     padding-right: 15px;
     border-radius: 6px;
     border: 1px solid #EAEAEA
-    
+}
+
+
+
+.brands-divs {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+    margin-left: 40px;
+
+
+}
+
+.brands {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.pink-button {
+    background: none;
+    border: none;
+}
+
+@media (min-width:320px) and (max-width: 766px) {
+    .page__title {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: 56px;
+    background: linear-gradient(to right, #F8F8F8 30%, #FFFFFF 70%);
+}
+
+.swiper-slide{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FFFFFF;
+    min-width: 240px;
+    min-height: 72px;
+    max-width: 240px;
+    max-height: 72px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 6px;
+    border: 1px solid #EAEAEA
 }
 
 .brands-divs {
@@ -60,16 +113,13 @@ body {
 
 
 }
-
 .brands {
-    display: inline-flex;
+    display: flex;
+    justify-content: flex-start;
     max-width: 512px;
-    width: 320px;
-    height: 196px;
+    width: 100%;
+    height: 192px;
     overflow: hidden;
 }
-
-.pink-button {
-    background: none;
-    border: none;
 }
+
